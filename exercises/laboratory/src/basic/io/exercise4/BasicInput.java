@@ -14,7 +14,7 @@ public class BasicInput {
         String userName;
         int myAge;
 
-        System.out.print("User name: ");
+        System.out.print("\nUser name: ");
         userName = scanner.nextLine();
 
         System.out.print("Your age: ");
@@ -24,7 +24,7 @@ public class BasicInput {
         System.out.print("Nice to meet you ");
         System.out.print(userName);
         System.out.println("\nWelcome to amazing world of Java!");
-        System.out.print("You’re " + myAge + " years old — it’s always a good age to learn programming");
+        System.out.print("You’re " + myAge + " years old — it’s always a good age to learn programming\n");
 
         scanner.close();
     }

@@ -8,7 +8,7 @@ package basic.io.exercise3;
  */
 public class SystemProperties {
     public static void main(String[] args) {
-        System.out.print("Java Installation Info\n");
+        System.out.print("\nJava Installation Info\n");
         System.out.println("------------------------");
         System.out.print("\tJava Vendor: ");
         System.out.print(System.getProperty("java.vendor"));
@@ -25,6 +25,6 @@ public class SystemProperties {
         System.out.print("\n\tOS: ");
         System.out.print(System.getProperty("os.name"));
         System.out.print("\n\tOS Arch: ");
-        System.out.print(System.getProperty("os.arch"));
+        System.out.print(System.getProperty("os.arch") + "\n");
     }
 }
